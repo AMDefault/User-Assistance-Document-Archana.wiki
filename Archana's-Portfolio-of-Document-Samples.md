@@ -1,6 +1,7 @@
 # Table of Contents
 1. [My topic Title](#Title-of-my-document)
 2. [My topic subtitle](##Sub-title)
+2. [My Video](###Video)
 
 
 # Title of my document
@@ -15,6 +16,7 @@ Here is my documentation
 
 [archana.dhaigude@houstonpolice.org](mailto:archana.dhaigude@houstonpolice.org)
 
+### Video
 <div align="left">
       <a href="https://www.youtube.com/watch?v=Z-vZuBX0Cmk">
          <img src="https://img.youtube.com/vi/Z-vZuBX0Cmk/0.jpg" style="width:100%;">
