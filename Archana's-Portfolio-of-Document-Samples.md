@@ -11,6 +11,12 @@ Here is my documentation
 | Column 1 | Column 2 | Column 3|Column 4
 ---|---|---|---
 
-
+![Sample Image Lemons](https://github.com/AMDefault/User-Assistance-Document-Archana/blob/main/marcel-l-PQewPJqNKwQ-unsplash.jpg)
 
 [archana.dhaigude@houstonpolice.org](mailto:archana.dhaigude@houstonpolice.org)
+
+<div align="left">
+      <a href="https://www.youtube.com/watch?v=Z-vZuBX0Cmk">
+         <img src="https://img.youtube.com/vi/Z-vZuBX0Cmk/0.jpg" style="width:100%;">
+      </a>
+</div>
